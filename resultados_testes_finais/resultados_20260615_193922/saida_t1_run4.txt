@@ -1,0 +1,3 @@
+Threads: 1
+Resultado (soma): 30608.441488
+Tempo de execucao: 11.484665 s
